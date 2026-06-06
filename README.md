@@ -61,12 +61,12 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=seongmincho33&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seongmincho33&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&langs_count=8" />
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=seongmincho33&theme=tokyonight" />
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=seongmincho33&theme=tokyonight" />
 
 <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=seongmincho33&theme=tokyonight&hide_border=true&background=1a1b27" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=seongmincho33&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=seongmincho33&theme=tokyo-night&hide_border=true&bg_color=1a1b27&area=true" />
 
 </div>
 
